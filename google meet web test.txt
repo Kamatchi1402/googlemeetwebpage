@@ -1,0 +1,23 @@
+package selenium;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class Amazontest {
+
+    public static void main(String[] args) {
+        // Setup ChromeDriver automatically
+        WebDriverManager.chromedriver().setup();
+
+        // Create WebDriver instance
+        WebDriver driver = new ChromeDriver();
+
+        // Open Amazon website
+        driver.get("https://meet.google.com/landing");
+
+        // Print the page title
+        driver.manage().window().maximize();
+
+    }
+}
